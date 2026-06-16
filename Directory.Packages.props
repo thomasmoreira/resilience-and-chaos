@@ -10,7 +10,7 @@
   </ItemGroup>
 
   <ItemGroup Label="Aspire — testes">
-    <PackageVersion Include="Aspire.Hosting.Testing" Version="13.4.3" />
+    <PackageVersion Include="Aspire.Hosting.Testing" Version="13.4.4" />
   </ItemGroup>
 
   <ItemGroup Label="Test framework">
