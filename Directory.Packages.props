@@ -4,8 +4,8 @@
   </PropertyGroup>
 
   <ItemGroup Label="Resiliência + caos (Polly v8 / Simmy)">
-    <PackageVersion Include="Polly.Core" Version="8.6.6" />
-    <PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="10.7.0" />
+    <PackageVersion Include="Polly.Core" Version="8.7.0" />
+    <PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="10.9.0" />
     <PackageVersion Include="Microsoft.Extensions.ServiceDiscovery" Version="10.7.0" />
   </ItemGroup>
 
