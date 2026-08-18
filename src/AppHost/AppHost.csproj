@@ -7,6 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup Label="Orchestrated services">
+    <PackageReference Include="Polly.Core" />
     <ProjectReference Include="../Payments/Payments.csproj" />
     <ProjectReference Include="../Orders/Orders.csproj" />
   </ItemGroup>
